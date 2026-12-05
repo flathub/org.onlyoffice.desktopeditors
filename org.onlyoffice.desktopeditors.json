@@ -13,7 +13,7 @@
         "--socket=wayland",
         "--socket=pulseaudio",
         "--share=network",
-        "--filesystem=host",
+        "--filesystem=home",
         "--filesystem=~/.local/share/gtk-3.0",
         "--filesystem=/tmp",
         "--filesystem=xdg-run/gvfs",
