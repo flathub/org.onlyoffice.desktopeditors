@@ -19,10 +19,12 @@
         "--filesystem=xdg-run/gvfs",
         "--filesystem=xdg-run/gvfsd",
         "--talk-name=org.gtk.vfs.*",
+        "--env=GIO_EXTRA_MODULES=/app/lib/gio/modules",
         "--env=LC_ALL=C.UTF-8",
         "--device=dri"
     ],
     "modules": [
+        "gvfs.json",
         {
             "name": "desktopeditors",
             "buildsystem": "simple",
