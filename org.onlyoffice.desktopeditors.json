@@ -45,15 +45,15 @@
                 {
                     "type": "archive",
                     "only-arches": ["x86_64"],
-                    "url": "https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/desktop/linux/generic/onlyoffice-desktopeditors-10.0.5-54-x86_64.tar.xz",
-                    "sha256": "8758b8114d219e58779e13138ab15d72b904b566c152333065c6ff0ad2ece115",
+                    "url": "https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/desktop/linux/generic/onlyoffice-desktopeditors-10.0.5-55-x86_64.tar.xz",
+                    "sha256": "d1bcba9fbc6a836e59d47e8ae7ebd3e686e8890d89d62467c3c05f64571c635f",
                     "strip-components": 0
                 },
                 {
                     "type": "archive",
                     "only-arches": ["aarch64"],
-                    "url": "https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/desktop/linux/generic/onlyoffice-desktopeditors-10.0.5-54-aarch64.tar.xz",
-                    "sha256": "8b1316806508338d2774c032056d6ba9412d36b9b3e771aef9ef6a31464b7ba2",
+                    "url": "https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/desktop/linux/generic/onlyoffice-desktopeditors-10.0.5-55-aarch64.tar.xz",
+                    "sha256": "811f4efbc0b47590e62a00239126672bc6fd6dab25488f0898bf8b0c6eee5559",
                     "strip-components": 0
                 },
                 {
