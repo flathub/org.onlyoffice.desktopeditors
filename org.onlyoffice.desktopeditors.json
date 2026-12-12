@@ -19,10 +19,12 @@
         "--filesystem=xdg-run/gvfs",
         "--filesystem=xdg-run/gvfsd",
         "--talk-name=org.gtk.vfs.*",
+        "--env=GIO_EXTRA_MODULES=/app/lib/gio/modules",
         "--env=LC_ALL=C.UTF-8",
         "--device=dri"
     ],
     "modules": [
+        "gvfs.json",
         {
             "name": "desktopeditors",
             "buildsystem": "simple",
@@ -43,15 +45,15 @@
                 {
                     "type": "archive",
                     "only-arches": ["x86_64"],
-                    "url": "https://download.onlyoffice.com/install/desktop/editors/linux/onlyoffice-desktopeditors-10.0.0-x64.tar.xz",
-                    "sha256": "b44158be6499c6fb3813b5904d000f72ef4d93c0e8f6ea6696501e575995da9a",
+                    "url": "https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/desktop/linux/generic/onlyoffice-desktopeditors-10.0.5-55-x86_64.tar.xz",
+                    "sha256": "d1bcba9fbc6a836e59d47e8ae7ebd3e686e8890d89d62467c3c05f64571c635f",
                     "strip-components": 0
                 },
                 {
                     "type": "archive",
                     "only-arches": ["aarch64"],
-                    "url": "https://download.onlyoffice.com/install/desktop/editors/linux/onlyoffice-desktopeditors-10.0.0-aarch64.tar.xz",
-                    "sha256": "d1276a052a5fb9d8a2ede6ab52c7f75aa5bcc2f6f01c6a0de258da0b886a1ff7",
+                    "url": "https://s3.eu-west-1.amazonaws.com/repo-doc-onlyoffice-com/desktop/linux/generic/onlyoffice-desktopeditors-10.0.5-55-aarch64.tar.xz",
+                    "sha256": "811f4efbc0b47590e62a00239126672bc6fd6dab25488f0898bf8b0c6eee5559",
                     "strip-components": 0
                 },
                 {

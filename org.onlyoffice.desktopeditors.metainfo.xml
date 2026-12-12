@@ -23,8 +23,8 @@
       <caption>Home</caption>
     </screenshot>
     <screenshot>
-      <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/AI_Tools_Dark.png</image>
-      <caption>AI Tools</caption>
+      <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/AI_Agent_Dark.png</image>
+      <caption>AI Agent</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Docs.png</image>
@@ -57,7 +57,7 @@
   <content_rating type="oars-1.1">
   </content_rating>
   <releases>
-    <release version="10.0.0" date="2026-10-13"/>
+    <release version="10.0.5" date="2026-12-12"/>
   </releases>
   <update_contact>nick_at_onlyoffice.com</update_contact>
 </component>
