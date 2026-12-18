@@ -2,8 +2,10 @@
 <component type="desktop-application">
   <id>org.onlyoffice.desktopeditors</id>
   <name>ONLYOFFICE Desktop Editors</name>
-  <developer id="org.onlyoffice"><name>ONLYOFFICE</name></developer>
+  <name xml:lang="fa">ویرایشگر‌های میزکار اونلی‌آفیس</name>
+  <developer id="org.onlyoffice"><name>ONLYOFFICE</name><name xml:lang="fa">اونلی‌آفیس</name></developer>
   <summary>Office productivity suite</summary>
+  <summary xml:lang="fa">مجموعهٔ بهره‌وری اداری</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>AGPL-3.0-only</project_license>
   <url type="homepage">https://onlyoffice.com</url>
@@ -21,34 +23,42 @@
     <screenshot type="default">
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Home_Dark.png</image>
       <caption>Home</caption>
+      <caption xml:lang="fa">خانه</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/AI_Tools_Dark.png</image>
       <caption>AI Tools</caption>
+      <caption xml:lang="fa">ابزار‌های هوشواره‌ای</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Docs.png</image>
       <caption>Docs</caption>
+      <caption xml:lang="fa">سندها</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/PDF_Editor.png</image>
       <caption>PDF Editor</caption>
+      <caption xml:lang="fa">ویرایشگر پی‌دی‌اف</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Sheets.png</image>
       <caption>Sheets</caption>
+      <caption xml:lang="fa">برگه‌ها</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Slides.png</image>
       <caption>Slides</caption>
+      <caption xml:lang="fa">پرده‌نماها</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Diagram_Viewer.png</image>
       <caption>Diagram Viewer</caption>
+      <caption xml:lang="fa">نمایشگر نمودار</caption>
     </screenshot>
     <screenshot>
       <image>https://raw.githubusercontent.com/flathub/org.onlyoffice.desktopeditors/master/screenshots/Templates.png</image>
       <caption>Templates</caption>
+      <caption xml:lang="fa">قالب‌ها</caption>
     </screenshot>
   </screenshots>
   <kudos>
