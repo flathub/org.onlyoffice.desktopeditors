@@ -1,0 +1,46 @@
+{
+    "name": "gvfs",
+    "buildsystem": "meson",
+    "config-opts": [
+        "-Dsystemduserunitdir=no",
+        "-Dtmpfilesdir=no",
+        "-Dadmin=false",
+        "-Dafc=false",
+        "-Dafp=false",
+        "-Darchive=false",
+        "-Dcdda=false",
+        "-Ddnssd=false",
+        "-Dgoa=false",
+        "-Dgoogle=false",
+        "-Dgphoto2=false",
+        "-Dhttp=false",
+        "-Dmtp=false",
+        "-Dnfs=false",
+        "-Donedrive=false",
+        "-Dsftp=false",
+        "-Dsmb=false",
+        "-Dudisks2=false",
+        "-Dwsdd=false",
+        "-Dbluray=false",
+        "-Dfuse=false",
+        "-Dgcr=false",
+        "-Dgcrypt=false",
+        "-Dgudev=false",
+        "-Dkeyring=false",
+        "-Dlogind=false",
+        "-Dlibusb=false"
+    ],
+    "cleanup": [
+        "/include",
+        "/libexec",
+        "/share",
+        "/lib/gvfs/libgvfsdaemon.so"
+    ],
+    "sources": [
+        {
+            "type": "archive",
+            "url": "https://download.gnome.org/sources/gvfs/1.58/gvfs-1.58.5.tar.xz",
+            "sha256": "be175df39c3ed48de7dce88c7ed72af7524dedc7119b1ff6bb2ac1566b912ce4"
+        }
+    ]
+}
